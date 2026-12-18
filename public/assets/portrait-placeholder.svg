@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1034" width="1100" height="1034" role="img" aria-label="Placeholder portrait">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1018"/>
+      <stop offset="0.55" stop-color="#1a0a10"/>
+      <stop offset="1" stop-color="#0a0709"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3d5a" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#ff3d5a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff3d5a" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <!-- shoulders -->
+  <path d="M110 1034 C120 800 250 720 430 680 L470 640 L630 640 L670 680 C850 720 980 800 990 1034 Z" fill="url(#body)"/>
+  <path d="M670 680 C850 720 980 800 990 1034" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  <!-- neck + head -->
+  <path d="M470 600 L470 650 C500 690 600 690 630 650 L630 600 Z" fill="#1d0b11"/>
+  <ellipse cx="550" cy="400" rx="165" ry="205" fill="url(#body)"/>
+  <path d="M640 230 C720 290 722 470 640 580" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  <!-- monogram on chest -->
+  <g fill="none" stroke="#ff3d5a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" transform="translate(455 800)">
+    <path d="M0 0 h44 c52 0 74 38 74 78 s-22 78 -74 78 h-44 z"/>
+    <path d="M250 8 c-18 -14 -40 -18 -60 -18 c-40 0 -62 22 -62 48 c0 78 140 36 140 100 c0 28 -28 44 -66 44 c-30 0 -52 -10 -70 -26" transform="translate(40 8) scale(0.78)"/>
+  </g>
+</svg>
